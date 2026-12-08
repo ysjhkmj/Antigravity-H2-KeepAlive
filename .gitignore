@@ -1,0 +1,16 @@
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local certs / runtime artifacts (never commit)
+*.pem
+*.key
+*.crt
+certs/
